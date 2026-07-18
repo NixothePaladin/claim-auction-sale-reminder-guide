@@ -5,7 +5,7 @@ description: Privacy Policy for the Claim & Auction Reminder browser extension.
 permalink: /privacy/
 ---
 
-<div class="guide-shell">
+<div class="guide-shell privacy-page">
   <article class="guide-article" markdown="1">
 
 # Privacy Policy

@@ -314,6 +314,15 @@ a:hover {
   padding: 58px 0 90px;
 }
 
+.guide-shell.privacy-page {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.privacy-page > .guide-article {
+  width: min(100%, 860px);
+  margin: 0 auto;
+}
+
 .table-of-contents {
   position: sticky;
   top: 105px;
@@ -710,4 +719,3 @@ a:hover {
     box-shadow: none;
   }
 }
-
