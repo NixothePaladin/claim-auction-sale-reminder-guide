@@ -15,8 +15,8 @@ description: Learn how to install, configure and use Claim & Auction Reminder fo
         Auction Reminder alert you when it is time to act.
       </p>
       <div class="hero-actions">
-        <span class="button button-primary button-disabled" aria-disabled="true">
-          Chrome Web Store — Coming Soon
+        <span class="button button-primary">
+          Install from Chrome Web Store
         </span>
         <a class="button button-secondary" href="#install-the-extension">Read the guide</a>
       </div>
@@ -39,7 +39,6 @@ description: Learn how to install, configure and use Claim & Auction Reminder fo
       <a href="#active-reminders">Active reminders</a>
       <a href="#past-reminders">Past reminders</a>
       <a href="#settings">Settings</a>
-      <a href="#update-without-losing-reminders">Update</a>
       <a href="#common-problems">Common problems</a>
       <a href="#privacy">Privacy</a>
     </nav>
@@ -60,63 +59,21 @@ You will need:
 - A computer that is awake, with the browser running, when an important alert is due.
 
 <div class="callout callout-gold">
-<strong>Chrome Web Store release coming soon:</strong> this guide currently includes the manual installation steps used by private testers. Once the Store listing is live, regular users will be able to install it with <strong>Add to Chrome</strong> without enabling Developer mode.
+<strong>Install from the Chrome Web Store:</strong> use the official Store listing so Chrome can install the extension and deliver future updates automatically.
 </div>
 
 ## Install the extension
 
-### 1. Extract the ZIP file
+### 1. Add it from the Chrome Web Store
 
-The browser cannot load a ZIP file directly. It needs the extracted extension folder.
+1. Open the official **Claim & Auction Reminder** listing in the Chrome Web Store.
+2. Select **Add to Chrome**.
+3. When Chrome asks for confirmation, select **Add extension**.
+4. Wait for Chrome to confirm that the extension has been added.
 
-#### Windows
+> Install only from the official Chrome Web Store listing. You do not need to download a ZIP file or enable Developer mode.
 
-1. Open your **Downloads** folder.
-2. Right-click `Claim-Auction-Reminder-Chromium-v1.5.1.zip`.
-3. Select **Extract Here**.
-4. If **Extract Here** is unavailable, select **Extract All…**, choose a location and complete the extraction.
-
-#### macOS
-
-1. Open **Downloads** in Finder.
-2. Double-click `Claim-Auction-Reminder-Chromium-v1.5.1.zip`.
-3. macOS creates an extracted folder beside the ZIP automatically.
-
-Open the extracted folder and check that it directly contains `manifest.json`, `popup.html`, `background.js` and an `icons` folder.
-
-<figure class="guide-shot">
-  <img src="{{ '/images/01-extract-the-zip.png' | relative_url }}" alt="Illustrated Windows and macOS instructions for extracting the extension ZIP file" />
-  <figcaption>Extract the ZIP and locate the folder that directly contains manifest.json.</figcaption>
-</figure>
-
-> **Important:** Keep the extracted extension folder after installation. Moving or deleting it can prevent an unpacked extension from loading.
-
-### 2. Open the browser’s Extensions page
-
-Enter the appropriate address in the browser address bar:
-
-| Browser | Address |
-| --- | --- |
-| Google Chrome | `chrome://extensions` |
-| Microsoft Edge | `edge://extensions` |
-| Brave | `brave://extensions` |
-
-### 3. Enable Developer mode and load the extension
-
-1. Turn on **Developer mode**. It is normally in the upper-right corner of the Extensions page.
-2. Select **Load unpacked**.
-3. Select the extracted folder that directly contains `manifest.json`.
-4. Select **Select Folder** on Windows or **Open** on macOS.
-5. Confirm that **Claim & Auction Reminder** appears on the Extensions page.
-
-<figure class="guide-shot">
-  <img src="{{ '/images/02-enable-developer-mode.png' | relative_url }}" alt="Chrome Extensions page showing Developer mode and the Load unpacked button" />
-  <figcaption>Private testers can load the extracted extension folder from the browser’s Extensions page.</figcaption>
-</figure>
-
-> Only load unpacked extensions from sources you trust. Developer mode is used here for the private testing copy and will not be required for the Chrome Web Store version.
-
-### 4. Pin the extension
+### 2. Pin the extension
 
 Pinning keeps the reminder icon visible, so you do not have to search for it each time.
 
@@ -239,23 +196,7 @@ If the test reminder says it was sent but nothing appears:
 3. Confirm that notifications are allowed for Google Chrome or your chosen browser.
 4. Completely close and reopen the browser, then try again.
 
-## Update without losing reminders
-
-For a manually installed testing copy, update the same installed extension rather than loading a second copy:
-
-1. Extract the new ZIP file.
-2. Copy the new files into the folder used by your existing extension, replacing the old extension files.
-3. Open the browser’s Extensions page.
-4. Find **Claim & Auction Reminder** and select **Reload**.
-5. Open the extension and confirm that your existing reminders remain available.
-
-> Loading the new files as a separate extension creates separate local storage. Updating the existing extension is what preserves its reminders.
-
 ## Common problems
-
-### “Manifest file is missing or unreadable”
-
-The wrong folder was selected. Choose the folder that directly contains `manifest.json`. Do not select the ZIP file itself.
 
 ### The reminder does not appear
 
@@ -264,14 +205,6 @@ The wrong folder was selected. Choose the folder that directly contains `manifes
 - Enable notifications for the browser in the operating-system settings.
 - Keep the browser running and the computer awake.
 - Check the reminder time and your computer’s time zone.
-
-### My reminders disappeared after an update
-
-You may have loaded the new files as a separate extension. Return to the original extension entry and update its existing folder instead. Each separately loaded extension has its own local storage.
-
-### The extension stopped loading after I moved the folder
-
-Move the folder back to its original location or remove the broken extension entry and load the folder again. Keep an unpacked testing copy in a permanent location.
 
 ## Privacy
 
@@ -284,7 +217,6 @@ Move the folder back to its original location or remove the broken extension ent
 
 ## Official help
 
-- [Load an unpacked extension — Chrome for Developers](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked)
 - [Install, manage and pin Chrome extensions — Google Chrome Help](https://support.google.com/chrome/answer/2664769)
 - [Windows notification and Focus guidance — Microsoft Support](https://support.microsoft.com/en-us/accessibility/windows/make-it-easier-to-focus-on-tasks)
 - [Turn a Focus on or off on Mac — Apple Support](https://support.apple.com/guide/mac-help/turn-a-focus-on-or-off-mchl999b7c1a/mac)
