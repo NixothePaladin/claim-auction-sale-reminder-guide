@@ -1,0 +1,9 @@
+title: "Claim & Auction Reminder"
+description: "Official user guide for the Claim & Auction Reminder Chromium extension."
+url: https://nixothepaladin.github.io
+baseurl: /claim-auction-sale-reminder-guide
+lang: en-AU
+markdown: kramdown
+permalink: pretty
+exclude:
+  - README.md

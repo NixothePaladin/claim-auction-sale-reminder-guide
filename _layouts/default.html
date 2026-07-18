@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en-AU' }}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ed4b3b" />
+    <meta
+      name="description"
+      content="{{ page.description | default: site.description | escape }}"
+    />
+    <meta property="og:title" content="{{ page.title | default: site.title | escape }}" />
+    <meta
+      property="og:description"
+      content="{{ page.description | default: site.description | escape }}"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="{{ page.url | absolute_url }}" />
+    <meta
+      property="og:image"
+      content="{{ '/assets/images/logo.png' | absolute_url }}"
+    />
+    <link rel="icon" type="image/png" href="{{ '/assets/images/logo.png' | relative_url }}" />
+    <link rel="canonical" href="{{ page.url | absolute_url }}" />
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}" />
+    <title>{{ page.title | default: site.title }} · {{ site.title }}</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#guide-content">Skip to the guide</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="{{ '/' | relative_url }}" aria-label="Claim and Auction Reminder user guide home">
+          <img src="{{ '/assets/images/logo.png' | relative_url }}" alt="" />
+          <span class="brand-copy">
+            <span class="brand-kicker">Never miss the drop</span>
+            <span class="brand-name">Claim &amp; Auction Reminder</span>
+          </span>
+        </a>
+        <nav class="header-nav" aria-label="Primary navigation">
+          <a href="#install-the-extension">Install</a>
+          <a href="#use-the-extension">Use</a>
+          <a href="#common-problems">Help</a>
+          <span class="version-badge">Guide v1.5.1</span>
+        </nav>
+      </div>
+    </header>
+
+    <main id="guide-content">
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <img src="{{ '/assets/images/logo.png' | relative_url }}" alt="" />
+        <p>
+          <strong>Claim &amp; Auction Reminder</strong><br />
+          Built to help you arrive on time for the sales that matter.
+        </p>
+      </div>
+      <p>
+        This public repository contains the user guide only. Extension source
+        code is maintained separately.
+      </p>
+    </footer>
+  </body>
+</html>
+
