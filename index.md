@@ -15,12 +15,17 @@ description: Learn how to install, configure and use Claim & Auction Reminder fo
         Auction Reminder alert you when it is time to act.
       </p>
       <div class="hero-actions">
-        <span class="button button-primary">
-          Install from Chrome Web Store
-        </span>
+        <a
+          class="button button-primary"
+          href="https://chromewebstore.google.com/detail/gicebcciljjjeaaflkpflchinnaokfom?utm_source=item-share-cb"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Install from Chrome Web Store <span class="button-arrow" aria-hidden="true">↗</span>
+        </a>
         <a class="button button-secondary" href="#install-the-extension">Read the guide</a>
       </div>
-      <p class="hero-note">For Chromium-based desktop browsers · Guide version 1.5.1</p>
+      <p class="hero-note">Available now · For Chromium-based desktop browsers · Guide version 1.5.2</p>
     </div>
     <div class="hero-art" aria-hidden="true">
       <img src="{{ '/assets/images/logo.png' | relative_url }}" alt="" />
@@ -40,6 +45,7 @@ description: Learn how to install, configure and use Claim & Auction Reminder fo
       <a href="#past-reminders">Past reminders</a>
       <a href="#settings">Settings</a>
       <a href="#common-problems">Common problems</a>
+      <a href="#support-the-project">Support the project</a>
       <a href="#privacy">Privacy</a>
     </nav>
   </aside>
@@ -59,14 +65,14 @@ You will need:
 - A computer that is awake, with the browser running, when an important alert is due.
 
 <div class="callout callout-gold">
-<strong>Install from the Chrome Web Store:</strong> use the official Store listing so Chrome can install the extension and deliver future updates automatically.
+<strong>Available on the Chrome Web Store:</strong> <a href="https://chromewebstore.google.com/detail/gicebcciljjjeaaflkpflchinnaokfom?utm_source=item-share-cb" target="_blank" rel="noopener noreferrer">install the official extension</a> so Chrome can deliver future updates automatically.
 </div>
 
 ## Install the extension
 
 ### 1. Add it from the Chrome Web Store
 
-1. Open the official **Claim & Auction Reminder** listing in the Chrome Web Store.
+1. Open the official [**Claim & Auction Reminder** listing](https://chromewebstore.google.com/detail/gicebcciljjjeaaflkpflchinnaokfom?utm_source=item-share-cb) in the Chrome Web Store.
 2. Select **Add to Chrome**.
 3. When Chrome asks for confirmation, select **Add extension**.
 4. Wait for Chrome to confirm that the extension has been added.
@@ -205,6 +211,39 @@ If the test reminder says it was sent but nothing appears:
 - Enable notifications for the browser in the operating-system settings.
 - Keep the browser running and the computer awake.
 - Check the reminder time and your computer’s time zone.
+
+## Support the project
+
+<section class="support-card">
+  <div class="support-copy">
+    <p class="support-kicker">Created independently</p>
+    <h3>Help me keep building useful things.</h3>
+    <p>
+      Hi, I’m Ron. I enjoy turning ideas into useful digital tools and creative
+      projects. When I’m not building something technical, I like to draw,
+      play video games and explore pop culture.
+    </p>
+    <p>
+      If Claim &amp; Auction Reminder has helped you catch a sale or auction,
+      you can support future improvements and new projects by buying me a coffee.
+      Every contribution is appreciated.
+    </p>
+    <a
+      class="button button-coffee"
+      href="https://buymeacoffee.com/nixo"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <span aria-hidden="true">☕</span> Buy me a coffee
+      <span class="button-arrow" aria-hidden="true">↗</span>
+    </a>
+  </div>
+  <div class="support-note">
+    <img src="{{ '/assets/images/logo.png' | relative_url }}" alt="" />
+    <strong>Small support.<br />More useful builds.</strong>
+    <span>Thank you for helping independent ideas grow.</span>
+  </div>
+</section>
 
 ## Privacy
 
